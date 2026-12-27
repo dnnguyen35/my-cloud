@@ -1,0 +1,16 @@
+{
+  "name": "My Cloud",
+  "short_name": "My Cloud",
+  "lang": "vi",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f8fb",
+  "theme_color": "#2158ad",
+  "icons": [
+    { "src": "cloud-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "cloud-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
